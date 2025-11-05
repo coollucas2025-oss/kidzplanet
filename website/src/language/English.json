@@ -1,0 +1,114 @@
+{
+  "general": {
+    "more": "more",
+    "less": "less",
+    "submit": "submit",
+    "donateNow": "Donate Now",
+    "projectsAndEngagements": "Projects and Engagement",
+    "boardMembers": "Board Members",
+    "cookie": "This website uses cookies to enhance the user experience."
+  },
+  "menubar": {
+    "home": "Home",
+    "projects": "Project",
+    "immogolf": "Immogolf",
+    "immoball": "Immoball",
+    "donation": "Donation",
+    "ueberuns": "About",
+    "contact": "Contact",
+    "news": "News"
+  },
+  "home": {
+    "title": "Education is the best chance for a better life.",
+    "moreVideos": "more videos",
+    "ambassadors": "Ambassadors",
+    "donators": "Donators",
+    "countryPartners": "Country Partners",
+    "globalPartners": "Global Partners",
+    "fundraisingPartners": "Supporter",
+    "otherPartners": "Other Partners"
+  },
+  "projects": {
+    "kplc": "kidz planet Learning Center",
+    "engagements": "Diverse Engagements",
+    "students": "Students",
+    "teacher": "Our Teachers"
+  },
+  "events": {
+    "countryPartner": "Country Partner",
+    "supporter": "Supporter"
+  },
+  "ball": {
+    "title": "Dancing, Networking and Doing Something Good",
+    "whatsupTitle": "This is what awaits you at next's Real Estate Ball",
+    "videoTitle": "Impressions from the Immobilienball 2025"
+  },
+  "golf": {
+    "title1": "Golfing, Networking",
+    "title2": "and Doing Something Good",
+    "register": {
+      "title": "Registration as an individual",
+      "firstName": "First Name*",
+      "lastName": "Last Name*",
+      "company": "Company*",
+      "function": "Function",
+      "street": "Street*",
+      "nr": "No.*",
+      "zip": "Zip*",
+      "city": "City*",
+      "phone": "Phone No*",
+      "email": "E-Mail*",
+      "home": "Home Club*",
+      "handycap": "Handycap*",
+      "regNo": "E-ASG/ASGI No*",
+      "notes": "Notes",
+      "formDisabled": "The registration is closed. For more information please contact us using the contact form"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "address": "Address",
+    "firstName": "First Name*",
+    "lastName": "Last Name*",
+    "email": "E-Mail*",
+    "message": "Message*",
+    "account": "Donation Account",
+    "successMessage": "Your message has been sent successfully, we will get back to you as soon as possible.",
+    "errorMessage": "Something went wrong, please try again.",
+    "send": "send"
+  },
+  "about": {
+    "revision": "Auditor",
+    "legalAdvice": "Legal Advice"
+  },
+  "legal": {
+    "title": "Legal",
+    "title1": "Disclaimer",
+    "text1": "The website operator assumes no liability for the correctness, accuracy, timeliness, completeness or reliability of the published information. Liability claims against the website operator for material or immaterial damages of any kind arising from the visit, use or non-use of the data provided, from incorrect use of the Internet connection or from possible technical errors are excluded. All published offers have a non-binding character. The website operator has the right to change, supplement or delete parts of websites or the entire content without prior notice or to discontinue the publication in part or in full",
+    "title2": "Liability for links",
+    "text2": " Links to websites of third parties, as well as references to them, are outside the responsibility of the website operator. Any responsibility for the contents of these websites is rejected. Whoever accesses, visits or uses third-party websites does so at their own risk",
+    "title3": "Copyrights",
+    "text3": "The copyright as well as all other rights to texts, images, photos or files on the website belong exclusively to the website operator or the stated rights holders. The reproduction of elements requires the written consent of the copyright holders",
+    "title4": "Use of Google Analytics",
+    "text4": "We use Google Analytics to analyze website usage. The resulting data is used to optimize our website. Google Analytics is a web analysis service provided by Google Inc. (1600 Amphitheatre Parkway, Mountain View, CA 94043, United States). Google processes the data for website use on our behalf and is contractually obliged to take measures to ensure the confidentiality of the processed data",
+    "text5": "During your visit to the website, the following data, among others, are recorded:",
+    "ul1": "Pages called up",
+    "ul2": "Your behavior on the pages (for example clicks, scrolling behavior and dwell time)",
+    "ul3": "Your approximate location (country and city)",
+    "ul4": "Your IP address (in abbreviated form so that no clear assignment is possible)",
+    "ul5": "Technical information such as browser, Internet provider, terminal device and screen resolution",
+    "ul6": "Source of origin of your visit (i.e. via which website or advertising medium you came to us)",
+    "text6": "This data is transferred to a Google server in the USA. Google complies with the data protection regulations of the 'EU-US Privacy Shield' agreement",
+    "text7": "Google Analytics stores cookies in your web browser for a period of two years since your last visit. These cookies contain a randomly generated user ID, with which you can be recognized during future visits to the website",
+    "text8": "The recorded data is stored together with the randomly generated User-ID, which enables the evaluation of pseudonymous user profiles. This user-related data is automatically deleted after 14 months. Other data remains stored in aggregated form for an unlimited period of time",
+    "text9": "If you do not agree with the collection, you can prevent this by installing the browser add-on once to deactivate Google Analytics"
+  },
+  "footer": {
+    "about": "about",
+    "contact": "contact",
+    "legal": "legal",
+    "address": "Address",
+    "donationsAccount": "Donations Account",
+    "phone": "phone"
+  }
+}

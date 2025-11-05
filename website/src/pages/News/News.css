@@ -1,0 +1,47 @@
+#news {
+  margin-top: 80px;
+  display: inline-block;
+  width: 90%;
+}
+
+#news .news-create {
+  margin: 50px 0px 100px 0px;
+  display: grid;
+  grid-template-columns: [col1-start] 1fr [col2-start] 1fr [col2-end];
+  grid-template-rows: [row1-start] 1fr [row2-start] 1fr [row2-end];
+  grid-gap: 40px;
+}
+
+#news .news-create-article {
+  grid-row: row1-start / row2-end;
+  grid-column: col1-start;
+}
+
+#news .news-create-twitter {
+  grid-row: row1-start;
+  grid-column: col2-start;
+  margin-top: 40px;
+}
+
+#news .news-create-facebook {
+  grid-row: row2-start;
+  grid-column: col2-start;
+  margin-top: 40px;
+}
+
+#single-news {
+  margin-top: 80px;
+  display: inline-block;
+  width: 90%;
+}
+
+#single-news-article {
+  width: 50%;
+  margin: 0px auto 40px auto;
+}
+
+@media screen and (max-width: 800px) {
+  #single-news-article {
+    width: 100%;
+  }
+}

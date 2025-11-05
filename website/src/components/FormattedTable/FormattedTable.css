@@ -1,0 +1,9 @@
+.formatted-table {
+  text-align: left;
+  margin-bottom: 30px;
+  color: #a6a6a6;
+}
+
+.formatted-table td {
+  padding: 5px 8px;
+}

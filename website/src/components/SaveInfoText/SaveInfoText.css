@@ -1,0 +1,7 @@
+.save-success p {
+  color: green;
+}
+
+.save-error p {
+  color: red;
+}
